@@ -61,7 +61,7 @@ def main():
            font=f(REG, 28), fill=INK)
     d.text((x0, y + 42), "CV mentions GST and Tally. This reads what he actually did, and quotes it.",
            font=f(REG, 28), fill=INK)
-    d.text((140, 1120), "Demo project  |  Santhosh Kumar S, AI/ML Engineer", font=f(BOLD, 30), fill=ACCENT)
+    d.text((140, 1120), "Santhosh Kumar S  |  AI/ML Engineer", font=f(BOLD, 30), fill=ACCENT)
     img.save(ROOT / "docs" / "cover.png")
     print("saved docs/cover.png")
 

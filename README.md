@@ -1,4 +1,4 @@
-# CV Screening Assistant (Demo 1)
+# CV Screening Assistant
 
 A recruiter gives it one job description and a batch of CVs. It ranks the candidates,
 says **Shortlist / Consider / Not a fit**, and backs every point with a quote from the CV.
