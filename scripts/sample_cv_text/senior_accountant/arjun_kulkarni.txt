@@ -23,4 +23,4 @@ B.Com, 2016
 SKILLS
 Tally Prime, GST, TDS, Excel (pivot tables, VLOOKUP)
 
-Fictional sample CV created for a product demo. Not a real person.
+Fictional sample CV. Not a real person.

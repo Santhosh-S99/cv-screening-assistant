@@ -1,5 +1,5 @@
 {
-  "note": "Stored results for the fictional sample CVs, used by Demo mode so the demo works without an API key. Written to match the Live AI output format; regenerate them with scripts/build_demo_cache.py once a key is set.",
+  "note": "Stored results for the fictional sample CVs, used by Sample mode so it works without an API key. Written to match the Live AI output format; regenerate them with scripts/build_sample_cache.py once a key is set.",
   "requirements": [
     {
       "id": "R1",

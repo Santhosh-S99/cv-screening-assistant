@@ -65,7 +65,7 @@ with st.sidebar:
             st.success(f"Using Claude model `{llm.model_name()}`")
         else:
             st.warning("No Anthropic credential found. Run `ant auth login` or set ANTHROPIC_API_KEY, then restart.")
-    elif mode == "demo":
+    elif mode == "sample":
         st.info("Uses stored results for the sample CVs, so it works with no API key and no internet.")
     else:
         st.info("Simple keyword matching, like a basic ATS filter. No AI and no API key.")
@@ -81,8 +81,8 @@ st.caption("Rank a batch of CVs against a job in minutes. Every point comes with
 st.subheader("1. The job")
 jobs = pipeline.sample_jobs()
 source = st.radio("Job description", ["Sample job", "My own job"], horizontal=True,
-                  index=0, disabled=(mode == "demo"), label_visibility="collapsed")
-if mode == "demo":
+                  index=0, disabled=(mode == "sample"), label_visibility="collapsed")
+if mode == "sample":
     source = "Sample job"
 
 job_key = None
@@ -106,7 +106,7 @@ if req_state_key not in st.session_state:
     st.session_state[req_state_key] = cached or keyword_mode.requirements_from_jd(jd_text)
 
 c1, c2, _ = st.columns([1, 1, 3])
-if c1.button("Read from job bullets", disabled=(mode == "demo" or not jd_text.strip())):
+if c1.button("Read from job bullets", disabled=(mode == "sample" or not jd_text.strip())):
     st.session_state[req_state_key] = keyword_mode.requirements_from_jd(jd_text)
 if c2.button("Extract with AI", disabled=(mode != "live" or not jd_text.strip())):
     from cvscreen import llm
@@ -118,7 +118,7 @@ if c2.button("Extract with AI", disabled=(mode != "live" or not jd_text.strip())
 
 edited = st.data_editor(
     reqs_to_df(st.session_state[req_state_key]),
-    num_rows="dynamic", width="stretch", hide_index=True, disabled=(mode == "demo"),
+    num_rows="dynamic", width="stretch", hide_index=True, disabled=(mode == "sample"),
     column_order=["Requirement", "Importance"],
     column_config={
         "Requirement": st.column_config.TextColumn(width="large"),
@@ -127,17 +127,17 @@ edited = st.data_editor(
     key=f"editor::{req_state_key}::{mode}",
 )
 requirements = df_to_reqs(edited)
-if mode == "demo":
-    st.caption("Demo mode uses the stored checklist. Switch to Live AI to edit it.")
+if mode == "sample":
+    st.caption("Sample mode uses the stored checklist. Switch to Live AI to edit it.")
 
 # ---------------------------------------------------------------- 3. CVs
 st.subheader("3. The CVs")
 cvs: list[pipeline.CV] = []
 use_samples = job_key is not None and st.radio(
     "CVs", ["Sample CVs for this job", "Upload CVs"], horizontal=True, label_visibility="collapsed",
-    disabled=(mode == "demo"),
+    disabled=(mode == "sample"),
 ) == "Sample CVs for this job"
-if mode == "demo":
+if mode == "sample":
     use_samples = True
 
 if use_samples and job_key:

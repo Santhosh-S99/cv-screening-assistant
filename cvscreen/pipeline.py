@@ -19,7 +19,7 @@ SAMPLE_DIR = ROOT / "sample_data"
 CACHE_DIR = SAMPLE_DIR / "cached_results"
 
 MODES = {
-    "demo": "Demo (sample data, no API key)",
+    "sample": "Sample data (no API key)",
     "live": "Live AI (Claude)",
     "keyword": "Keyword match only (no AI)",
 }
@@ -78,7 +78,7 @@ def screen(
     blind: bool = True,
     job_key: Optional[str] = None,
     progress: Optional[Callable[[int, int, str], None]] = None,
-    demo_delay: float = 0.35,
+    sample_delay: float = 0.35,
     workers: int = 4,
 ) -> List[CandidateResult]:
     if not requirements:
@@ -95,12 +95,12 @@ def screen(
         name = guess_candidate_name(cv.text, cv.file_name)
         text_for_scoring = redact(cv.text, name) if blind else cv.text
         try:
-            if mode == "demo":
+            if mode == "sample":
                 cache = load_cache(job_key or "") if job_key else None
                 entry = cache and cache["results"].get(Path(cv.file_name).stem)
                 if not entry:
-                    raise LookupError("Demo mode only has stored results for the sample CVs. Use Live AI or Keyword mode for other files.")
-                time.sleep(demo_delay)  # paced so the progress bar is visible on camera
+                    raise LookupError("Sample mode only has stored results for the sample CVs. Use Live AI or Keyword mode for other files.")
+                time.sleep(sample_delay)  # paced so the progress bar is visible
                 assessment = Assessment(**entry)
                 # Stored results were written against the blind (redacted) text.
                 text_for_scoring = redact(cv.text, name)

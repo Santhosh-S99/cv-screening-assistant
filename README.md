@@ -27,20 +27,20 @@ All sample people and companies are fictional.
 
 | Mode | Needs a key? | Use it for |
 |---|---|---|
-| Demo (sample data) | No | Recording the video. Uses stored results for the 13 sample CVs, so it never breaks on camera. |
+| Sample data | No | Trying it without a key. Uses stored results for the 13 sample CVs. |
 | Live AI (Claude) | Yes | Real screening of any job and any CVs (PDF, DOCX, TXT). |
 | Keyword match only | No | A fallback, and a contrast: it shows how a basic ATS keyword filter gets fooled. |
 
-The stored demo results were written by hand in the exact format Live AI returns, and every
+The stored sample results were written by hand in the exact format Live AI returns, and every
 quote in them is checked against the CV by the tests. Once you have a key, run
-`python scripts/build_demo_cache.py` to replace them with real Claude output.
+`python scripts/build_sample_cache.py` to replace them with real Claude output.
 
 ## Setup
 
 Python 3.10 or newer.
 
 ```bash
-cd demo1-cv-screening
+cd cv-screening-assistant
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
@@ -67,13 +67,13 @@ Expect a few US cents per CV with Opus; check real numbers in the Claude Console
 streamlit run app.py
 ```
 
-Opens at http://localhost:8501. Demo mode is selected by default.
+Opens at http://localhost:8501. Sample mode is selected by default.
 
 Command-line version:
 
 ```bash
 python -m cvscreen.cli --job sample_data/jobs/senior_accountant.md \
-    --cvs sample_data/cvs/senior_accountant --mode demo --out shortlist.xlsx
+    --cvs sample_data/cvs/senior_accountant --mode sample --out shortlist.xlsx
 python -m cvscreen.cli --job my_job.pdf --cvs ./my_cvs --mode live --out shortlist.xlsx
 ```
 
@@ -99,29 +99,12 @@ cvscreen/
 sample_data/
   jobs/                     2 fictional job descriptions
   cvs/                      13 fictional CVs as PDF, DOCX and TXT
-  cached_results/           stored results used by Demo mode
+  cached_results/           stored results used by Sample mode
 scripts/
   make_sample_files.py      rebuilds the sample PDFs/DOCX from scripts/sample_cv_text/
-  build_demo_cache.py       refreshes stored results from Live AI
+  build_sample_cache.py     refreshes stored results from Live AI
 tests/test_screening.py
 ```
-
-## 2-minute video outline
-
-Use the **Senior Accountant** sample job. It has the clearest story.
-
-| Time | Show | Say |
-|---|---|---|
-| 0:00–0:15 | The app, empty | "A small agency gets 50 to 200 CVs per role. Reading them takes a recruiter most of a day. This does the first pass in about a minute." |
-| 0:15–0:35 | Step 1 and 2: the job and its checklist | "It turns the job description into a checklist of must-haves and nice-to-haves. The recruiter can change anything here before screening." |
-| 0:35–0:50 | Step 3: 8 CVs (PDF, Word, text), click **Screen 8 CVs** | "Here are 8 CVs in mixed formats. One click." |
-| 0:50–1:10 | Results table and the metrics row | "Ranked, with a score and a plain-English summary for each candidate. Four to shortlist, two to consider." |
-| 1:10–1:30 | Open Meera, then Farhana | "Every point has the line from the CV that supports it, and the tool checks the quote is really there. Farhana is close but has 4.5 years, not 5, and has assisted with month-end close rather than owned it. That's exactly what you'd ask in the interview, so it suggests the questions too." |
-| 1:30–1:45 | Open **Keyword filter vs. this screening**, point at Rohan | "A keyword filter put Rohan, a software engineer, above a real accountant because his CV says GST and Tally. This reads what he actually did." |
-| 1:45–2:00 | Click **Shortlist (Excel)**, open the file | "The shortlist goes straight into Excel for your client. Names and contact details are hidden from the AI by default." |
-
-Tips: record at 1280×800 or larger, zoom the browser to 110%, and click Screen once before
-recording so everything is loaded.
 
 ## Limits worth knowing
 

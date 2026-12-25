@@ -1,7 +1,7 @@
 """Keyword mode: no AI, no API key.
 
 This is roughly what a basic ATS keyword filter does. It is useful as a fallback
-and as a contrast in the demo: it rewards CVs that mention the right words even
+and as a contrast: it rewards CVs that mention the right words even
 when the person has never done the job.
 """
 

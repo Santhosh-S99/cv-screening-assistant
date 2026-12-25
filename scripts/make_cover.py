@@ -1,4 +1,4 @@
-"""Draw docs/cover.png from the Demo-mode run on the Senior Accountant sample job."""
+"""Draw docs/cover.png from the Sample-mode run on the Senior Accountant sample job."""
 
 from __future__ import annotations
 
@@ -25,7 +25,7 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         out = Path(tmp) / "s.xlsx"
         subprocess.run([sys.executable, "-m", "cvscreen.cli", "--job", "sample_data/jobs/senior_accountant.md",
-                        "--cvs", "sample_data/cvs/senior_accountant", "--mode", "demo", "--out", str(out)],
+                        "--cvs", "sample_data/cvs/senior_accountant", "--mode", "sample", "--out", str(out)],
                        cwd=ROOT, check=True, capture_output=True)
         df = pd.read_excel(out, sheet_name="All candidates")
 

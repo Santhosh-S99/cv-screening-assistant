@@ -1,7 +1,7 @@
 """Command-line version of the screener.
 
 Examples (from the project folder):
-  python -m cvscreen.cli --job sample_data/jobs/senior_accountant.md --cvs sample_data/cvs/senior_accountant --mode demo
+  python -m cvscreen.cli --job sample_data/jobs/senior_accountant.md --cvs sample_data/cvs/senior_accountant --mode sample
   python -m cvscreen.cli --job my_job.pdf --cvs ./cvs --mode live --out shortlist.xlsx
 """
 
@@ -19,7 +19,7 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="Rank CVs against a job description.")
     ap.add_argument("--job", required=True, help="Job description file (PDF, DOCX, TXT or MD)")
     ap.add_argument("--cvs", required=True, help="Folder of CVs")
-    ap.add_argument("--mode", choices=list(pipeline.MODES), default="demo")
+    ap.add_argument("--mode", choices=list(pipeline.MODES), default="sample")
     ap.add_argument("--out", help="Write results to .xlsx or .csv")
     ap.add_argument("--no-blind", action="store_true", help="Send names and contact details to the scorer")
     args = ap.parse_args(argv)
@@ -42,7 +42,7 @@ def main(argv: list[str] | None = None) -> int:
     paths = sorted(p for p in Path(args.cvs).iterdir() if p.suffix.lower() in SUPPORTED)
     cvs = [pipeline.CV(p.name, extract_text(p.name, p.read_bytes())) for p in paths]
     results = pipeline.screen(args.mode, jd_text, requirements, cvs, blind=not args.no_blind, job_key=job_key,
-                              demo_delay=0, progress=lambda d, t, n: print(f"  [{d}/{t}] {n}", file=sys.stderr))
+                              sample_delay=0, progress=lambda d, t, n: print(f"  [{d}/{t}] {n}", file=sys.stderr))
 
     print()
     for i, r in enumerate(results, start=1):

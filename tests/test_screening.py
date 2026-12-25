@@ -35,9 +35,9 @@ def test_every_sample_file_parses(job):
 
 
 @pytest.mark.parametrize("job", JOBS)
-def test_demo_mode_ranks_and_every_quote_is_in_the_cv(job):
+def test_sample_mode_ranks_and_every_quote_is_in_the_cv(job):
     jd, reqs, cvs = load(job)
-    results = pipeline.screen("demo", jd, reqs, cvs, job_key=job, demo_delay=0)
+    results = pipeline.screen("sample", jd, reqs, cvs, job_key=job, sample_delay=0)
     assert all(r.error is None for r in results)
     scores = [r.score for r in results]
     assert scores == sorted(scores, reverse=True)
@@ -49,11 +49,11 @@ def test_demo_mode_ranks_and_every_quote_is_in_the_cv(job):
 
 def test_ai_ranking_beats_keyword_trap():
     jd, reqs, cvs = load("senior_accountant")
-    demo = {r.file_name: r for r in pipeline.screen("demo", jd, reqs, cvs, job_key="senior_accountant", demo_delay=0)}
+    stored = {r.file_name: r for r in pipeline.screen("sample", jd, reqs, cvs, job_key="senior_accountant", sample_delay=0)}
     kw = {r.file_name: r for r in pipeline.screen("keyword", jd, reqs, cvs)}
     trap = "rohan_pillai.pdf"
-    assert demo[trap].recommendation == "Not a fit"
-    assert kw[trap].score > demo[trap].score + 30
+    assert stored[trap].recommendation == "Not a fit"
+    assert kw[trap].score > stored[trap].score + 30
 
 
 def test_scoring_rules():
@@ -80,7 +80,7 @@ def test_evidence_check():
 
 def test_exports(tmp_path):
     jd, reqs, cvs = load("inside_sales_executive")
-    results = pipeline.screen("demo", jd, reqs, cvs, job_key="inside_sales_executive", demo_delay=0)
+    results = pipeline.screen("sample", jd, reqs, cvs, job_key="inside_sales_executive", sample_delay=0)
     xlsx = tmp_path / "s.xlsx"
     xlsx.write_bytes(export.to_excel(results, reqs, "Inside Sales"))
     import openpyxl

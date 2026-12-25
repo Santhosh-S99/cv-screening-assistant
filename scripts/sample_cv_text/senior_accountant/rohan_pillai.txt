@@ -17,4 +17,4 @@ B.Tech Computer Science, 2019
 SKILLS
 Python, SQL, REST APIs, Power BI, Excel automation
 
-Fictional sample CV created for a product demo. Not a real person.
+Fictional sample CV. Not a real person.
