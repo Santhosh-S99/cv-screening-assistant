@@ -1,0 +1,26 @@
+Arjun Kulkarni
+Accountant | Mysuru
+arjun.k@example.com | +91 90000 00002
+
+SUMMARY
+M.Com graduate with 6 years of experience in retail accounting.
+
+WORK HISTORY
+Senior Accounts Executive, Greenleaf Supermarkets (fictional) | 2020 - Present
+- Handle GST return filing (GSTR-1 and GSTR-3B) for 22 retail stores.
+- Prepare TDS challans and file quarterly TDS returns.
+- Run month-end close, accruals and support finalisation of accounts with the auditors.
+- Maintain books in Tally Prime.
+
+Accounts Executive, Greenleaf Supermarkets (fictional) | 2018 - 2020
+- Vendor ledger reconciliation and petty cash.
+- Built Excel pivot tables and VLOOKUP sheets for store-wise margin reports.
+
+EDUCATION
+M.Com, 2018
+B.Com, 2016
+
+SKILLS
+Tally Prime, GST, TDS, Excel (pivot tables, VLOOKUP)
+
+Fictional sample CV created for a product demo. Not a real person.

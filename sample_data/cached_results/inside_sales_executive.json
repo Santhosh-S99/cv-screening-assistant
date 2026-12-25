@@ -1,0 +1,314 @@
+{
+  "note": "Stored results for the fictional sample CVs, used by Demo mode so the demo works without an API key. Written to match the Live AI output format; regenerate them with scripts/build_demo_cache.py once a key is set.",
+  "requirements": [
+    {
+      "id": "R1",
+      "text": "2+ years of B2B inside sales or telesales experience",
+      "importance": "must",
+      "keywords": [
+        "inside sales",
+        "telesales",
+        "B2B"
+      ]
+    },
+    {
+      "id": "R2",
+      "text": "Proven record of meeting monthly sales targets (with numbers)",
+      "importance": "must",
+      "keywords": [
+        "target",
+        "quota",
+        "%"
+      ]
+    },
+    {
+      "id": "R3",
+      "text": "Daily use of a CRM such as HubSpot, Salesforce or Zoho CRM",
+      "importance": "must",
+      "keywords": [
+        "CRM",
+        "HubSpot",
+        "Salesforce",
+        "Zoho"
+      ]
+    },
+    {
+      "id": "R4",
+      "text": "Outbound prospecting through cold calls, cold emails or LinkedIn",
+      "importance": "must",
+      "keywords": [
+        "cold call",
+        "cold email",
+        "LinkedIn",
+        "outbound",
+        "prospecting"
+      ]
+    },
+    {
+      "id": "R5",
+      "text": "Experience selling SaaS or software products",
+      "importance": "nice",
+      "keywords": [
+        "SaaS",
+        "software"
+      ]
+    },
+    {
+      "id": "R6",
+      "text": "Knowledge of HR, payroll or HR-tech",
+      "importance": "nice",
+      "keywords": [
+        "HR",
+        "payroll",
+        "HR-tech"
+      ]
+    }
+  ],
+  "results": {
+    "ananya_iyer": {
+      "current_title": "Inside Sales Executive",
+      "years_experience": 3,
+      "summary": "3 years of inside sales for HR-tech SaaS, selling attendance and payroll software to HR heads, at 112% of quota. Almost the exact profile the client described.",
+      "checks": [
+        {
+          "requirement_id": "R1",
+          "status": "met",
+          "evidence": "3 years of B2B inside sales experience selling HR-tech SaaS to mid-size companies."
+        },
+        {
+          "requirement_id": "R2",
+          "status": "met",
+          "evidence": "Achieved 112% of monthly quota on average across FY24."
+        },
+        {
+          "requirement_id": "R3",
+          "status": "met",
+          "evidence": "Log every call and deal stage in HubSpot CRM."
+        },
+        {
+          "requirement_id": "R4",
+          "status": "met",
+          "evidence": "Make 70+ cold calls a day and run LinkedIn outreach sequences."
+        },
+        {
+          "requirement_id": "R5",
+          "status": "met",
+          "evidence": "Sell attendance and payroll SaaS to HR heads at 100 to 1,000 employee companies."
+        },
+        {
+          "requirement_id": "R6",
+          "status": "met",
+          "evidence": "Sell attendance and payroll SaaS to HR heads"
+        }
+      ],
+      "strengths": [
+        "Sells the same product category to the same buyers",
+        "Above quota with numbers",
+        "Call volume already matches the role"
+      ],
+      "concerns": [
+        "May be approached by competitors, so notice period and counter-offers need checking"
+      ],
+      "interview_questions": [
+        "What is your notice period, and would you face a counter-offer?",
+        "How do you qualify a 50-employee company differently from a 500-employee one?"
+      ]
+    },
+    "sneha_patil": {
+      "current_title": "Inside Sales Executive",
+      "years_experience": 2.5,
+      "summary": "2.5 years of inside sales for a corporate learning platform, regularly above target and using Salesforce. Product is software but not HR or payroll.",
+      "checks": [
+        {
+          "requirement_id": "R1",
+          "status": "met",
+          "evidence": "2.5 years of B2B inside sales experience at an edtech platform."
+        },
+        {
+          "requirement_id": "R2",
+          "status": "met",
+          "evidence": "Hit 130% of monthly revenue target in 7 of the last 12 months."
+        },
+        {
+          "requirement_id": "R3",
+          "status": "met",
+          "evidence": "Manage pipeline and forecasts in Salesforce."
+        },
+        {
+          "requirement_id": "R4",
+          "status": "met",
+          "evidence": "Daily cold calling and LinkedIn prospecting to new accounts."
+        },
+        {
+          "requirement_id": "R5",
+          "status": "partial",
+          "evidence": "Sell corporate learning platform subscriptions to L&D managers."
+        },
+        {
+          "requirement_id": "R6",
+          "status": "missing",
+          "evidence": ""
+        }
+      ],
+      "strengths": [
+        "Strong target record with numbers",
+        "Sells subscriptions to corporate buyers"
+      ],
+      "concerns": [
+        "No HR or payroll product knowledge",
+        "Hit target in 7 of 12 months, so ask about the other 5"
+      ],
+      "interview_questions": [
+        "What happened in the months you missed target?",
+        "How would you pitch payroll software to a finance head?"
+      ]
+    },
+    "neha_joshi": {
+      "current_title": "Business Development Representative",
+      "years_experience": 1,
+      "summary": "1 year as a BDR booking demos for invoicing SaaS, at 78% of her meeting target. Right kind of work, but junior and below target.",
+      "checks": [
+        {
+          "requirement_id": "R1",
+          "status": "partial",
+          "evidence": "Business development representative with 1 year of experience at a B2B SaaS startup."
+        },
+        {
+          "requirement_id": "R2",
+          "status": "partial",
+          "evidence": "Reached 78% of monthly meeting target on average."
+        },
+        {
+          "requirement_id": "R3",
+          "status": "met",
+          "evidence": "Manage leads and activities in Zoho CRM."
+        },
+        {
+          "requirement_id": "R4",
+          "status": "met",
+          "evidence": "Run cold email campaigns and cold calls to finance managers."
+        },
+        {
+          "requirement_id": "R5",
+          "status": "met",
+          "evidence": "Book demos for account executives selling invoicing SaaS to small businesses."
+        },
+        {
+          "requirement_id": "R6",
+          "status": "missing",
+          "evidence": ""
+        }
+      ],
+      "strengths": [
+        "Already books SaaS demos for account executives",
+        "Has called finance managers, one of the client's buyer groups"
+      ],
+      "concerns": [
+        "1 year against a 2-year requirement",
+        "Averaging 78% of target"
+      ],
+      "interview_questions": [
+        "What would help you get above target in a new role?",
+        "Have you closed any deals yourself or only booked demos?"
+      ]
+    },
+    "karthik_reddy": {
+      "current_title": "Sales Officer",
+      "years_experience": 4,
+      "summary": "4 years of FMCG field sales who meets volume targets, but has no inside sales, CRM or software experience.",
+      "checks": [
+        {
+          "requirement_id": "R1",
+          "status": "partial",
+          "evidence": "4 years of field sales experience with FMCG distributors."
+        },
+        {
+          "requirement_id": "R2",
+          "status": "met",
+          "evidence": "Met monthly volume targets in 10 of 12 months in FY24."
+        },
+        {
+          "requirement_id": "R3",
+          "status": "missing",
+          "evidence": ""
+        },
+        {
+          "requirement_id": "R4",
+          "status": "partial",
+          "evidence": "Do cold visits to new retail outlets to expand coverage."
+        },
+        {
+          "requirement_id": "R5",
+          "status": "missing",
+          "evidence": ""
+        },
+        {
+          "requirement_id": "R6",
+          "status": "missing",
+          "evidence": ""
+        }
+      ],
+      "strengths": [
+        "Consistent target record"
+      ],
+      "concerns": [
+        "Field sales, not phone-based inside sales",
+        "Tracks work in Excel, no CRM",
+        "No software or HR product exposure"
+      ],
+      "interview_questions": [
+        "How comfortable are you making 60 calls a day instead of visits?",
+        "Have you used any CRM?"
+      ]
+    },
+    "imran_qureshi": {
+      "current_title": "Customer Support Specialist",
+      "years_experience": 3,
+      "summary": "3 years in customer support at a payroll software company. Knows the product area well but has never worked in sales.",
+      "checks": [
+        {
+          "requirement_id": "R1",
+          "status": "missing",
+          "evidence": ""
+        },
+        {
+          "requirement_id": "R2",
+          "status": "missing",
+          "evidence": ""
+        },
+        {
+          "requirement_id": "R3",
+          "status": "partial",
+          "evidence": "Use Freshdesk to manage tickets and customer history."
+        },
+        {
+          "requirement_id": "R4",
+          "status": "missing",
+          "evidence": ""
+        },
+        {
+          "requirement_id": "R5",
+          "status": "met",
+          "evidence": "Customer Support Specialist, PayNest Payroll Software (fictional)"
+        },
+        {
+          "requirement_id": "R6",
+          "status": "met",
+          "evidence": "Resolve payroll and attendance software tickets for HR teams."
+        }
+      ],
+      "strengths": [
+        "Deep payroll software knowledge",
+        "Talks to HR teams every day"
+      ],
+      "concerns": [
+        "No sales experience or targets",
+        "Freshdesk is a support tool, not a sales CRM"
+      ],
+      "interview_questions": [
+        "Why do you want to move from support into sales?",
+        "Tell me about a time you convinced a customer to buy or upgrade."
+      ]
+    }
+  }
+}

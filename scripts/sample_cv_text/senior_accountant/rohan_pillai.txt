@@ -1,0 +1,20 @@
+Rohan Pillai
+Software Engineer | Kochi
+rohan.p@example.com | +91 90000 00006
+
+SUMMARY
+Python developer with 5 years of experience building accounting software integrations.
+
+EXPERIENCE
+Software Engineer, LedgerBridge Tech (fictional) | 2020 - Present
+- Built a GST invoicing module in Python that syncs with Tally Prime and SAP FICO.
+- Wrote TDS calculation APIs used by 40 client companies.
+- Automated month-end close dashboards in Power BI for finance teams.
+
+EDUCATION
+B.Tech Computer Science, 2019
+
+SKILLS
+Python, SQL, REST APIs, Power BI, Excel automation
+
+Fictional sample CV created for a product demo. Not a real person.

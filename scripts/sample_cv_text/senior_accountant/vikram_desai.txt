@@ -1,0 +1,23 @@
+Vikram Desai
+Finance Manager - FP&A | Pune
+vikram.d@example.com | +91 90000 00004
+
+SUMMARY
+MBA Finance with 9 years in financial planning and analysis for FMCG companies.
+
+EXPERIENCE
+FP&A Manager, Sunrise Foods (fictional) | 2019 - Present
+- Lead annual budgeting and monthly variance analysis for a Rs 600 crore business.
+- Led an FP&A team of 3 analysts.
+- Reviewed GST impact on pricing for new product launches.
+- Built reporting packs from SAP BPC and SAP FICO data.
+
+Financial Analyst, Sunrise Foods (fictional) | 2016 - 2019
+- Supported month-end reporting and budget vs actual reviews.
+- Built Excel models with pivot tables and scenario analysis.
+
+EDUCATION
+MBA (Finance), 2016
+B.E. Mechanical Engineering, 2013
+
+Fictional sample CV created for a product demo. Not a real person.

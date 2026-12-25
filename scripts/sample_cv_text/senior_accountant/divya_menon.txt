@@ -1,0 +1,23 @@
+Divya Menon
+Senior Accountant | Coimbatore
+divya.m@example.com | +91 90000 00007
+
+PROFILE
+Cost and Management Accountant (CMA) with 8 years of experience in a road transport company.
+
+EXPERIENCE
+Senior Accountant, Nilgiri Roadways (fictional) | 2019 - Present
+- Responsible for finalisation of accounts and statutory audit for two subsidiaries.
+- Handle GST return filing, e-way bill reconciliation and GST audits.
+- Manage TDS compliance, including quarterly returns and lower deduction certificates.
+- Lead a team of 4 accountants.
+- Books maintained in Tally ERP 9, migrated to Tally Prime in 2023.
+
+Accountant, Nilgiri Roadways (fictional) | 2016 - 2019
+- Fleet expense accounting, fuel card reconciliation and driver advances.
+
+EDUCATION
+CMA (ICMAI), 2016
+B.Com, 2014
+
+Fictional sample CV created for a product demo. Not a real person.

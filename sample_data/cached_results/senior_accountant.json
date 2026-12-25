@@ -1,0 +1,567 @@
+{
+  "note": "Stored results for the fictional sample CVs, used by Demo mode so the demo works without an API key. Written to match the Live AI output format; regenerate them with scripts/build_demo_cache.py once a key is set.",
+  "requirements": [
+    {
+      "id": "R1",
+      "text": "CA, CA Inter, CMA or M.Com qualification",
+      "importance": "must",
+      "keywords": [
+        "CA",
+        "CA Inter",
+        "CMA",
+        "M.Com",
+        "Chartered Accountant"
+      ]
+    },
+    {
+      "id": "R2",
+      "text": "5+ years of experience in accounting or finance roles",
+      "importance": "must",
+      "keywords": [
+        "accounting",
+        "finance",
+        "years"
+      ]
+    },
+    {
+      "id": "R3",
+      "text": "Hands-on GST return filing and TDS compliance",
+      "importance": "must",
+      "keywords": [
+        "GST",
+        "TDS",
+        "GSTR"
+      ]
+    },
+    {
+      "id": "R4",
+      "text": "Month-end close and finalisation of accounts, including statutory audit support",
+      "importance": "must",
+      "keywords": [
+        "month-end",
+        "finalisation",
+        "audit"
+      ]
+    },
+    {
+      "id": "R5",
+      "text": "Working knowledge of Tally Prime or SAP FICO",
+      "importance": "must",
+      "keywords": [
+        "Tally",
+        "SAP FICO"
+      ]
+    },
+    {
+      "id": "R6",
+      "text": "Advanced Excel (pivot tables, VLOOKUP or XLOOKUP)",
+      "importance": "nice",
+      "keywords": [
+        "pivot",
+        "VLOOKUP",
+        "XLOOKUP",
+        "Excel"
+      ]
+    },
+    {
+      "id": "R7",
+      "text": "Experience in logistics, transport or supply chain companies",
+      "importance": "nice",
+      "keywords": [
+        "logistics",
+        "transport",
+        "supply chain",
+        "freight",
+        "warehous"
+      ]
+    },
+    {
+      "id": "R8",
+      "text": "Has managed or mentored junior accountants",
+      "importance": "nice",
+      "keywords": [
+        "mentored",
+        "team of",
+        "managed",
+        "lead"
+      ]
+    }
+  ],
+  "results": {
+    "meera_raghunathan": {
+      "current_title": "Deputy Manager - Accounts",
+      "years_experience": 7,
+      "summary": "Chartered Accountant with 7 years in logistics and warehousing accounts who already owns GST, TDS and month-end close for a road freight business. Meets every must-have and every nice-to-have.",
+      "checks": [
+        {
+          "requirement_id": "R1",
+          "status": "met",
+          "evidence": "Chartered Accountant (ICAI), 2017"
+        },
+        {
+          "requirement_id": "R2",
+          "status": "met",
+          "evidence": "Chartered Accountant with 7 years of experience in accounting and compliance"
+        },
+        {
+          "requirement_id": "R3",
+          "status": "met",
+          "evidence": "File GSTR-1, GSTR-3B and annual GSTR-9 returns for three state registrations."
+        },
+        {
+          "requirement_id": "R4",
+          "status": "met",
+          "evidence": "Own month-end close and finalisation of accounts for a 400-truck road freight business."
+        },
+        {
+          "requirement_id": "R5",
+          "status": "met",
+          "evidence": "Posted entries and ran bank reconciliations in SAP FICO."
+        },
+        {
+          "requirement_id": "R6",
+          "status": "met",
+          "evidence": "Built pivot tables and XLOOKUP-based reports for weekly vendor payment runs."
+        },
+        {
+          "requirement_id": "R7",
+          "status": "met",
+          "evidence": "Swiftline Cargo Movers (fictional), Bengaluru"
+        },
+        {
+          "requirement_id": "R8",
+          "status": "met",
+          "evidence": "Mentored 2 junior accountants on reconciliations and GST workflows."
+        }
+      ],
+      "strengths": [
+        "Owns month-end close and GST for a road freight business, very close to the client's setup",
+        "Closed the FY24 statutory audit with zero qualifications",
+        "Uses both SAP FICO and Tally Prime"
+      ],
+      "concerns": [
+        "May expect a manager-level title and salary after a Deputy Manager role"
+      ],
+      "interview_questions": [
+        "What is your current role title and what level are you looking for next?",
+        "How do you handle GST across several state registrations at month end?"
+      ]
+    },
+    "divya_menon": {
+      "current_title": "Senior Accountant",
+      "years_experience": 8,
+      "summary": "CMA with 8 years at a road transport company who finalises accounts, handles GST and TDS, and leads a team of 4. Excel skills are not mentioned.",
+      "checks": [
+        {
+          "requirement_id": "R1",
+          "status": "met",
+          "evidence": "Cost and Management Accountant (CMA)"
+        },
+        {
+          "requirement_id": "R2",
+          "status": "met",
+          "evidence": "8 years of experience in a road transport company"
+        },
+        {
+          "requirement_id": "R3",
+          "status": "met",
+          "evidence": "Handle GST return filing, e-way bill reconciliation and GST audits."
+        },
+        {
+          "requirement_id": "R4",
+          "status": "met",
+          "evidence": "Responsible for finalisation of accounts and statutory audit for two subsidiaries."
+        },
+        {
+          "requirement_id": "R5",
+          "status": "met",
+          "evidence": "Books maintained in Tally ERP 9, migrated to Tally Prime in 2023."
+        },
+        {
+          "requirement_id": "R6",
+          "status": "missing",
+          "evidence": ""
+        },
+        {
+          "requirement_id": "R7",
+          "status": "met",
+          "evidence": "Accountant, Nilgiri Roadways (fictional)"
+        },
+        {
+          "requirement_id": "R8",
+          "status": "met",
+          "evidence": "Lead a team of 4 accountants."
+        }
+      ],
+      "strengths": [
+        "Transport industry accounting, including fleet and fuel card reconciliation",
+        "Owns finalisation and statutory audit for two companies",
+        "Already leads a team of 4"
+      ],
+      "concerns": [
+        "No mention of Excel skills",
+        "Based in Coimbatore, so relocation to Bengaluru needs checking"
+      ],
+      "interview_questions": [
+        "Walk me through a monthly MIS report you built. Which Excel tools did you use?",
+        "Are you open to working on-site in Bengaluru five days a week?"
+      ]
+    },
+    "suresh_babu": {
+      "current_title": "Accounts Manager",
+      "years_experience": 12,
+      "summary": "M.Com with 12 years in manufacturing accounts who manages a team of 6 and owns GST, TDS and finalisation in SAP FICO. No logistics background and Excel level is unclear.",
+      "checks": [
+        {
+          "requirement_id": "R1",
+          "status": "met",
+          "evidence": "M.Com, 2012"
+        },
+        {
+          "requirement_id": "R2",
+          "status": "met",
+          "evidence": "M.Com with 12 years of experience in accounting for manufacturing companies."
+        },
+        {
+          "requirement_id": "R3",
+          "status": "met",
+          "evidence": "Own monthly GST returns, annual GST reconciliation and TDS compliance."
+        },
+        {
+          "requirement_id": "R4",
+          "status": "met",
+          "evidence": "Drive month-end close and finalisation of accounts with the statutory auditors."
+        },
+        {
+          "requirement_id": "R5",
+          "status": "met",
+          "evidence": "Implemented SAP FICO for the finance team in 2019."
+        },
+        {
+          "requirement_id": "R6",
+          "status": "partial",
+          "evidence": "Prepared reports in MS Excel."
+        },
+        {
+          "requirement_id": "R7",
+          "status": "missing",
+          "evidence": ""
+        },
+        {
+          "requirement_id": "R8",
+          "status": "met",
+          "evidence": "Manage a team of 6 in accounts payable, receivables and general ledger."
+        }
+      ],
+      "strengths": [
+        "12 years of experience with full ownership of compliance and finalisation",
+        "Led an SAP FICO rollout",
+        "Manages a team of 6"
+      ],
+      "concerns": [
+        "Currently a manager, so the Senior Accountant role may be a step down",
+        "No logistics or transport experience"
+      ],
+      "interview_questions": [
+        "What attracts you to a Senior Accountant role after managing a team?",
+        "Which Excel functions do you rely on for monthly reporting?"
+      ]
+    },
+    "arjun_kulkarni": {
+      "current_title": "Senior Accounts Executive",
+      "years_experience": 6,
+      "summary": "M.Com with 6 years in retail accounts who files GST and TDS and runs month-end close in Tally Prime. No logistics experience and no team handling.",
+      "checks": [
+        {
+          "requirement_id": "R1",
+          "status": "met",
+          "evidence": "M.Com graduate with 6 years of experience in retail accounting."
+        },
+        {
+          "requirement_id": "R2",
+          "status": "met",
+          "evidence": "M.Com graduate with 6 years of experience in retail accounting."
+        },
+        {
+          "requirement_id": "R3",
+          "status": "met",
+          "evidence": "Handle GST return filing (GSTR-1 and GSTR-3B) for 22 retail stores."
+        },
+        {
+          "requirement_id": "R4",
+          "status": "met",
+          "evidence": "Run month-end close, accruals and support finalisation of accounts with the auditors."
+        },
+        {
+          "requirement_id": "R5",
+          "status": "met",
+          "evidence": "Maintain books in Tally Prime."
+        },
+        {
+          "requirement_id": "R6",
+          "status": "met",
+          "evidence": "Built Excel pivot tables and VLOOKUP sheets for store-wise margin reports."
+        },
+        {
+          "requirement_id": "R7",
+          "status": "missing",
+          "evidence": ""
+        },
+        {
+          "requirement_id": "R8",
+          "status": "missing",
+          "evidence": ""
+        }
+      ],
+      "strengths": [
+        "Handles GST for 22 locations, so used to multi-site compliance",
+        "Solid Tally Prime and Excel skills"
+      ],
+      "concerns": [
+        "Retail background, no logistics exposure",
+        "Has not managed or mentored anyone"
+      ],
+      "interview_questions": [
+        "How would you approach freight and vendor accounting you have not handled before?",
+        "Have you ever trained or reviewed the work of a junior colleague?"
+      ]
+    },
+    "farhana_sheikh": {
+      "current_title": "Accounts Associate",
+      "years_experience": 4.5,
+      "summary": "CA Inter with 4.5 years at an e-commerce fulfilment company who files GST and TDS herself but only assists with month-end close. Slightly under the 5-year requirement.",
+      "checks": [
+        {
+          "requirement_id": "R1",
+          "status": "met",
+          "evidence": "CA Intermediate (both groups cleared), ICAI, 2020"
+        },
+        {
+          "requirement_id": "R2",
+          "status": "partial",
+          "evidence": "CA Inter with 4.5 years of experience in accounts and taxation"
+        },
+        {
+          "requirement_id": "R3",
+          "status": "met",
+          "evidence": "File monthly GSTR-1 and GSTR-3B returns and reconcile GSTR-2B input credit."
+        },
+        {
+          "requirement_id": "R4",
+          "status": "partial",
+          "evidence": "Assist the finance lead with month-end close and audit schedules."
+        },
+        {
+          "requirement_id": "R5",
+          "status": "met",
+          "evidence": "Maintain books in Tally Prime for our warehouse operations."
+        },
+        {
+          "requirement_id": "R6",
+          "status": "met",
+          "evidence": "Use pivot tables and XLOOKUP in Excel for inventory and freight cost reports."
+        },
+        {
+          "requirement_id": "R7",
+          "status": "partial",
+          "evidence": "e-commerce fulfilment company"
+        },
+        {
+          "requirement_id": "R8",
+          "status": "missing",
+          "evidence": ""
+        }
+      ],
+      "strengths": [
+        "Hands-on GST and TDS filing",
+        "Warehouse and freight cost reporting is close to the client's work",
+        "Strong Excel"
+      ],
+      "concerns": [
+        "4.5 years against a 5-year requirement",
+        "Has assisted with month-end close rather than owned it"
+      ],
+      "interview_questions": [
+        "Which parts of month-end close and finalisation have you done on your own?",
+        "How would you handle the statutory audit without a finance lead to support you?"
+      ]
+    },
+    "vikram_desai": {
+      "current_title": "FP&A Manager",
+      "years_experience": 9,
+      "summary": "MBA Finance with 9 years in budgeting and analysis at an FMCG company. Strong analyst, but his work is planning rather than bookkeeping, GST filing or finalisation.",
+      "checks": [
+        {
+          "requirement_id": "R1",
+          "status": "partial",
+          "evidence": "MBA (Finance), 2016"
+        },
+        {
+          "requirement_id": "R2",
+          "status": "met",
+          "evidence": "MBA Finance with 9 years in financial planning and analysis for FMCG companies."
+        },
+        {
+          "requirement_id": "R3",
+          "status": "partial",
+          "evidence": "Reviewed GST impact on pricing for new product launches."
+        },
+        {
+          "requirement_id": "R4",
+          "status": "partial",
+          "evidence": "Supported month-end reporting and budget vs actual reviews."
+        },
+        {
+          "requirement_id": "R5",
+          "status": "met",
+          "evidence": "Built reporting packs from SAP BPC and SAP FICO data."
+        },
+        {
+          "requirement_id": "R6",
+          "status": "met",
+          "evidence": "Built Excel models with pivot tables and scenario analysis."
+        },
+        {
+          "requirement_id": "R7",
+          "status": "missing",
+          "evidence": ""
+        },
+        {
+          "requirement_id": "R8",
+          "status": "met",
+          "evidence": "Led an FP&A team of 3 analysts."
+        }
+      ],
+      "strengths": [
+        "9 years in finance with team leadership",
+        "Strong Excel and SAP reporting"
+      ],
+      "concerns": [
+        "FP&A background, no hands-on GST or TDS filing",
+        "Has not owned finalisation of accounts",
+        "MBA instead of CA, CMA or M.Com"
+      ],
+      "interview_questions": [
+        "Have you ever filed GST or TDS returns yourself?",
+        "Why are you moving from FP&A into a core accounting role?"
+      ]
+    },
+    "lakshmi_narayan": {
+      "current_title": "Accounts Executive",
+      "years_experience": 3,
+      "summary": "B.Com with 3 years of voucher entry in Tally Prime. Prepares GST data for a consultant but does not file returns. Too junior for this role.",
+      "checks": [
+        {
+          "requirement_id": "R1",
+          "status": "missing",
+          "evidence": ""
+        },
+        {
+          "requirement_id": "R2",
+          "status": "partial",
+          "evidence": "B.Com graduate with 3 years of experience as an accounts executive"
+        },
+        {
+          "requirement_id": "R3",
+          "status": "partial",
+          "evidence": "Prepared GST data sheets for the external tax consultant."
+        },
+        {
+          "requirement_id": "R4",
+          "status": "partial",
+          "evidence": "Assisted with month-end closing entries."
+        },
+        {
+          "requirement_id": "R5",
+          "status": "met",
+          "evidence": "Data entry of purchase and sales vouchers in Tally Prime."
+        },
+        {
+          "requirement_id": "R6",
+          "status": "partial",
+          "evidence": "Basic Excel for daily cash reports."
+        },
+        {
+          "requirement_id": "R7",
+          "status": "missing",
+          "evidence": ""
+        },
+        {
+          "requirement_id": "R8",
+          "status": "missing",
+          "evidence": ""
+        }
+      ],
+      "strengths": [
+        "Uses Tally Prime daily"
+      ],
+      "concerns": [
+        "3 years against a 5-year requirement",
+        "No GST or TDS filing of her own",
+        "B.Com only"
+      ],
+      "interview_questions": [
+        "Which GST returns have you filed yourself?",
+        "What parts of month-end close did you handle?"
+      ]
+    },
+    "rohan_pillai": {
+      "current_title": "Software Engineer",
+      "years_experience": 5,
+      "summary": "Python developer who builds accounting software. His CV mentions GST, TDS, Tally and SAP, but as software he built, not accounting work he did. Not a fit for an accountant role.",
+      "checks": [
+        {
+          "requirement_id": "R1",
+          "status": "missing",
+          "evidence": ""
+        },
+        {
+          "requirement_id": "R2",
+          "status": "missing",
+          "evidence": ""
+        },
+        {
+          "requirement_id": "R3",
+          "status": "missing",
+          "evidence": ""
+        },
+        {
+          "requirement_id": "R4",
+          "status": "missing",
+          "evidence": ""
+        },
+        {
+          "requirement_id": "R5",
+          "status": "partial",
+          "evidence": "Built a GST invoicing module in Python that syncs with Tally Prime and SAP FICO."
+        },
+        {
+          "requirement_id": "R6",
+          "status": "partial",
+          "evidence": "Python, SQL, REST APIs, Power BI, Excel automation"
+        },
+        {
+          "requirement_id": "R7",
+          "status": "missing",
+          "evidence": ""
+        },
+        {
+          "requirement_id": "R8",
+          "status": "missing",
+          "evidence": ""
+        }
+      ],
+      "strengths": [
+        "Knows accounting software from the technical side"
+      ],
+      "concerns": [
+        "Software engineer, not an accountant",
+        "No accounting qualification or accounting experience"
+      ],
+      "interview_questions": [
+        "Is this application meant for a software role with the client instead?",
+        "Have you ever done bookkeeping or compliance work yourself?"
+      ]
+    }
+  }
+}

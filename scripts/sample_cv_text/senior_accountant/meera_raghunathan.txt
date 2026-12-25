@@ -1,0 +1,27 @@
+Meera Raghunathan
+Chartered Accountant | Bengaluru
+meera.r@example.com | +91 90000 00001 | linkedin.com/in/example-meera
+
+PROFILE
+Chartered Accountant with 7 years of experience in accounting and compliance for logistics and warehousing businesses.
+
+EXPERIENCE
+Deputy Manager - Accounts, Swiftline Cargo Movers (fictional), Bengaluru | 2021 - Present
+- Own month-end close and finalisation of accounts for a 400-truck road freight business.
+- File GSTR-1, GSTR-3B and annual GSTR-9 returns for three state registrations.
+- Manage TDS deductions, quarterly TDS returns and Form 16A issue.
+- Led statutory audit support and closed the FY24 audit with zero qualifications.
+- Mentored 2 junior accountants on reconciliations and GST workflows.
+
+Accounts Executive, Harbourline Warehousing (fictional), Chennai | 2017 - 2021
+- Posted entries and ran bank reconciliations in SAP FICO.
+- Built pivot tables and XLOOKUP-based reports for weekly vendor payment runs.
+
+EDUCATION
+Chartered Accountant (ICAI), 2017
+B.Com, 2014
+
+SKILLS
+SAP FICO, Tally Prime, GST, TDS, Advanced Excel, MIS reporting
+
+Fictional sample CV created for a product demo. Not a real person.

@@ -1,0 +1,18 @@
+Sneha Patil
+Inside Sales Executive | Pune
+sneha.p@example.com | +91 90000 00015
+
+SUMMARY
+2.5 years of B2B inside sales experience at an edtech platform.
+
+EXPERIENCE
+Inside Sales Executive, SkillSprout Learning (fictional) | 2022 - Present
+- Sell corporate learning platform subscriptions to L&D managers.
+- Hit 130% of monthly revenue target in 7 of the last 12 months.
+- Daily cold calling and LinkedIn prospecting to new accounts.
+- Manage pipeline and forecasts in Salesforce.
+
+EDUCATION
+B.Com, 2022
+
+Fictional sample CV created for a product demo. Not a real person.

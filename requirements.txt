@@ -1,0 +1,10 @@
+anthropic>=2.25
+streamlit>=1.50
+pydantic>=2.7
+pypdf>=5.0
+python-docx>=1.1
+pandas>=2.2
+openpyxl>=3.1
+# only needed to rebuild the sample PDFs and to run the tests
+fpdf2>=2.7
+pytest>=8.0

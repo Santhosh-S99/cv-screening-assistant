@@ -1,0 +1,20 @@
+Farhana Sheikh
+Accounts Professional | Bengaluru
+farhana.s@example.com | +91 90000 00003
+
+ABOUT ME
+CA Inter with 4.5 years of experience in accounts and taxation at an e-commerce fulfilment company.
+
+EXPERIENCE
+Accounts Associate, QuickCrate Fulfilment (fictional) | 2020 - Present
+- File monthly GSTR-1 and GSTR-3B returns and reconcile GSTR-2B input credit.
+- Compute TDS on vendor payments and file quarterly TDS returns.
+- Assist the finance lead with month-end close and audit schedules.
+- Maintain books in Tally Prime for our warehouse operations.
+- Use pivot tables and XLOOKUP in Excel for inventory and freight cost reports.
+
+EDUCATION
+CA Intermediate (both groups cleared), ICAI, 2020
+B.Com, 2019
+
+Fictional sample CV created for a product demo. Not a real person.

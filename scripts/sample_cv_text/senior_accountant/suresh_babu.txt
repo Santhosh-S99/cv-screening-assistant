@@ -1,0 +1,22 @@
+Suresh Babu
+Accounts Manager | Bengaluru
+suresh.b@example.com | +91 90000 00008
+
+SUMMARY
+M.Com with 12 years of experience in accounting for manufacturing companies.
+
+EXPERIENCE
+Accounts Manager, Deccan Polymers (fictional) | 2017 - Present
+- Manage a team of 6 in accounts payable, receivables and general ledger.
+- Own monthly GST returns, annual GST reconciliation and TDS compliance.
+- Drive month-end close and finalisation of accounts with the statutory auditors.
+- Implemented SAP FICO for the finance team in 2019.
+
+Accountant, Deccan Polymers (fictional) | 2012 - 2017
+- Ledger scrutiny, bank reconciliation and fixed asset register.
+- Prepared reports in MS Excel.
+
+EDUCATION
+M.Com, 2012
+
+Fictional sample CV created for a product demo. Not a real person.
